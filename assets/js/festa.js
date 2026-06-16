@@ -1,4 +1,4 @@
-let NomeDosConvidados = ["Fane", "Lohse", "Sebille", "Ifan"]
+let NomeDosConvidados = ["Fane", "Lohse", "Sebille", "Ifan", "Lydia"]
 
 const participar = document.querySelector(".participar")
 const btnEntrada = document.querySelector(".btnEntrada")
